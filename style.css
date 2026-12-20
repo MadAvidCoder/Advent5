@@ -1,13 +1,9 @@
 body {
   margin: 0;
   background: #031b2b;
-  background-image:
-    radial-gradient(circle, white 2px, transparent 3px),
-    radial-gradient(circle, white 1px, transparent 2px);
-  background-size:
-    90px 90px,
-    50px 50px;
-  animation: snow 12s linear infinite;
+  background-image: url("asssets/tree-borders.png");
+  background-size: 45px;
+  animation: snow 6s linear infinite;
   display: flex;
   justify-content: center;
   min-height: 100vh;
@@ -17,9 +13,7 @@ body {
 
 @keyframes snow {
   to {
-    background-position:
-      0 90px,
-      25px 85px;
+    background-position: 45px 90px;
   }
 }
 
