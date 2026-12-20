@@ -11,8 +11,8 @@ let posy = 0;
 
 // 3. when a key is pressed...
 document.onmousemove = function (event) {
-  const eventx = event.clientX - 550;
-  const eventy = event.clientY - 270;
+  const eventx = event.clientX - stage.getBoundingClientRect().left - 112;
+  const eventy = event.clientY - stage.getBoundingClientRect().top - 97;
   if (0 <= eventx && eventx <= 630 && 0 <= eventy && eventy <= 330) {
     posx = eventx;
     posy = eventy;
