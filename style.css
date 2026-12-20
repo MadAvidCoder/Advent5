@@ -1,6 +1,13 @@
 body {
   margin: 0;
-  background: #9cd8ea;
+  background: #031b2b;
+  background-image:
+    radial-gradient(circle, white 2px, transparent 3px),
+    radial-gradient(circle, white 1px, transparent 2px);
+  background-size:
+    90px 90px,
+    50px 50px;
+  animation: snow 12s linear infinite;
   display: flex;
   justify-content: center;
   min-height: 100vh;
@@ -8,12 +15,20 @@ body {
   overflow: hidden;
 }
 
+@keyframes snow {
+  to {
+    background-position:
+      0 90px,
+      25px 85px;
+  }
+}
+
 .desk {
   position: relative;
   width: 700px;
   height: 400px;
-  border: 4px solid black;
-  background: #eeeeee;
+  border: 3px solid #1f0e09;
+  background: #371a10;
   z-index: 1;
 }
 
@@ -28,9 +43,20 @@ body {
   box-sizing: border-box;
   width: 300px;
   height: 150px;
-  border: 3px solid green;
-  background: #cccccc;
+  border: 6px solid #6b4423;
+  border-radius: 10px;
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.6);
+  padding: 12px;
+  background: #4e2a1b;
   z-index: 0;
+}
+
+.drawer img {
+  max-width: 100%;
+}
+
+.drawer iframe {
+  border: 0;
 }
 
 .magnifying-glass {
@@ -54,7 +80,7 @@ body {
   left: 69px;
   width: 12px;
   height: 55px;
-  background: rgb(77, 39, 4);
+  background: repeating-linear-gradient(45deg, #c0392b 0 6px, #ffffff 6px 12px);
   border-radius: 6px;
   transform: rotate(-45deg);
   transform-origin: top center;
