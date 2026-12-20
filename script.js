@@ -10,6 +10,33 @@ let posx = 0;
 let posy = 0;
 
 // 3. when a key is pressed...
+document.onmousemove = function (event) {
+  const eventx = event.clientX - 550;
+  const eventy = event.clientY - 270;
+  if (0 <= eventx && eventx <= 630 && 0 <= eventy && eventy <= 330) {
+    posx = eventx;
+    posy = eventy;
+
+    glass.style.left = posx - 10 + "px";
+    glass.style.top = posy - 10 + "px";
+
+    for (const object of sobjects) {
+      if (
+        posx - 20 < object.offsetLeft &&
+        object.offsetLeft < posx + 20 &&
+        posy - 20 < object.offsetTop &&
+        object.offsetTop < posy + 20
+      ) {
+        object.classList.add("big");
+        stage.classList.add("open-" + object.id);
+      } else {
+        object.classList.remove("big");
+        stage.classList.remove("open-" + object.id);
+      }
+    }
+  }
+};
+
 document.onkeydown = function (event) {
   if (event.key === "ArrowUp") {
     posy -= 10;
