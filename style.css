@@ -35,8 +35,8 @@ body {
 
 .magnifying-glass {
   position: absolute;
-  top: 0;
-  left: 0;
+  top: -10px;
+  left: -10px;
   width: 100px;
   height: 100px;
   background-color: rgba(173, 216, 230, 0.35);
@@ -68,6 +68,10 @@ body {
   background-size: 25px;
   background-repeat: no-repeat;
   background-position: center;
+  transition: background-size 0.3s;
+}
+.object.big {
+  background-size: 80px;
 }
 
 #website {

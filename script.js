@@ -1,0 +1,48 @@
+// 1. grab the glass from the page
+const glass = document.querySelector(".magnifying-glass");
+const website = document.querySelector("#website");
+
+const sobjects = document.querySelectorAll(".object");
+
+// 2. remember where the glass is (x and y)
+let posx = 0;
+let posy = 0;
+
+// 3. when a key is pressed...
+document.onkeydown = function (event) {
+  if (event.key === "ArrowUp") {
+    posy -= 10;
+  } else if (event.key === "ArrowDown") {
+    posy += 10;
+  } else if (event.key === "ArrowLeft") {
+    posx -= 10;
+  } else if (event.key === "ArrowRight") {
+    posx += 10;
+  }
+  if (posy < 0) {
+    posy = 0;
+  }
+  if (posx > 600) {
+    posx = 600;
+  }
+  if (posx < 0) {
+    posx = 0;
+  }
+  if (posy > 300) {
+    posy = 300;
+  }
+  glass.style.left = posx - 10 + "px";
+  glass.style.top = posy - 10 + "px";
+  // a. ignore keys that aren't arrows
+  // b. update: change x and y
+  // c. limit: don't let them leave the desk
+  // d. move: put the glass at the new position
+
+  for (const object of sobjects) {
+    if (posx === object.offsetLeft && posy === object.offsetTop) {
+      object.classList.add("big");
+    } else {
+      object.classList.remove("big");
+    }
+  }
+};
