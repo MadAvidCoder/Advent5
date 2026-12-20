@@ -39,7 +39,12 @@ document.onkeydown = function (event) {
   // d. move: put the glass at the new position
 
   for (const object of sobjects) {
-    if (posx === object.offsetLeft && posy === object.offsetTop) {
+    if (
+      posx - 20 < object.offsetLeft &&
+      object.offsetLeft < posx + 20 &&
+      posy - 20 < object.offsetTop &&
+      object.offsetTop < posy + 20
+    ) {
       object.classList.add("big");
     } else {
       object.classList.remove("big");
