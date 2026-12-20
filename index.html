@@ -8,11 +8,43 @@
   </head>
   <body>
     <div class="stage">
-      <div class="drawer" id="website-drawer"><p>a note</p></div>
-      <div class="drawer" id="drawing-drawer"><p>a drawing</p></div>
-      <div class="drawer" id="map-drawer"><p>a place</p></div>
-      <div class="drawer" id="list-drawer"><p>a list</p></div>
-      <div class="drawer" id="song-drawer"><p>our song</p></div>
+      <div class="drawer" id="website-drawer">
+        A note:<br />You two cats are so fluffy and adorably cute in everything
+        you do, even when thoroughly irritating 🙃
+      </div>
+      <div class="drawer" id="drawing-drawer">
+        <p>This one's Waffle</p>
+        <img src="waffle.png" alt="waffle" />
+      </div>
+      <div class="drawer" id="map-drawer">
+        <p>And this is Tortellini</p>
+        <img src="tortellini.png" alt="tortellini" />
+      </div>
+      <div class="drawer" id="list-drawer">
+        <p>Why you are so adorable :)</p>
+        <ul>
+          <li>So fluffy</li>
+          <li>Curling up with me</li>
+          <li>Adorably cute</li>
+          <li>Always full of enjoy</li>
+          <li><s>Waking me up</s></li>
+        </ul>
+      </div>
+      <div class="drawer" id="song-drawer">
+        <div style="display: flex; gap: 10px">
+          <iframe
+            id="video"
+            src="https://www.youtube.com/embed/alN1ePd2mrg?enablejsapi=1"
+            referrerpolicy="strict-origin-when-cross-origin"
+            frameborder="0"
+          ></iframe>
+          <p font="sans-serif" style="color: white">
+            Your favourite, erm... <i>nature</i> video.<br /><br /><i
+              >Space to play</i
+            >
+          </p>
+        </div>
+      </div>
 
       <div class="desk">
         <div class="object" id="website"></div>
@@ -26,5 +58,6 @@
     </div>
 
     <script src="script.js"></script>
+    <script src="https://www.youtube.com/iframe_api"></script>
   </body>
 </html>

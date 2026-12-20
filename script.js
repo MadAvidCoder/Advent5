@@ -37,7 +37,20 @@ document.onmousemove = function (event) {
   }
 };
 
+let player;
+function onYouTubeIframeAPIReady() {
+  player = new YT.Player("video");
+}
+
 document.onkeydown = function (event) {
+  if (event.code === "Space" && player) {
+    if (player.getPlayerState() === 1) {
+      player.pauseVideo();
+    } else {
+      player.playVideo();
+    }
+  }
+
   if (event.key === "ArrowUp") {
     posy -= 10;
   } else if (event.key === "ArrowDown") {
